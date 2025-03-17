@@ -48,3 +48,22 @@ TMFSR|Frames between checks for Star death: <60> Frames
 REMAS|Chance of a star destruction, 1 in <5>
 ```
 The config just shown is very easy to understand, the only thing that may be confusing is the part to the left, however, the user shouldn't be interacting with that part anyway.
+
+#Data Types
+You can use four different forced data types with Fancy Config with the optional Type Indentifiers.
+
+With Type Indentifiers, an example file may look like this:
+```
+SIZEX|INT| Monitor X Px amount: <1920>
+SIZEY|INT| Monitor Y Px amount: <1080>
+STRTM|INT| Number of star templates to be loaded: <3>
+# Image Settings
+LEVL0|STR| Image used for level 0 planets: <./img/l0.png>
+LEVL1|STR| Image used for level 1 planets: <./img/l1.png>
+```
+
+Here are the avaliable Type Identifiers:
+* INT/int | Interature
+* STR/str | String
+* BOOL/bool | Boolean
+* FLOAT/float | Floating Point Number
