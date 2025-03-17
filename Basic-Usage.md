@@ -4,9 +4,9 @@ There are many ways to use Fancy Config, but here is a basic example:
 
 Example.py
 ```python
-from fancy_config import read_data`
-print(read_data("FOOD","./example.fconfig")) # Example usage of the function`
-print(read_data("FNUM","./example.fconfig"))`
+from fancy_config import read_data
+print(read_data("FOOD","./example.fconfig")) # Example usage of the function
+print(read_data("FNUM","./example.fconfig"))
 ```
 Example.fconfig
 ```
