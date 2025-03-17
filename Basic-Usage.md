@@ -33,3 +33,18 @@ Example.py
 from fancy_config import read_data
 print(round(read_data("FNUM","./example.fconfig"))) # Example custom type handling
 ```
+
+# Designing human readable config files
+If your making a software that is likely to be used by people that don't have that much technical knowledge, it is good to know how to make good human readable config files.
+
+The good thing is that Fancy Config makes that easy, being also plain English (except for the key and optional type identifiers).
+
+For example, you could have the following config:
+```
+# Star Settings
+MINOS|Minimum number of stars <250>
+MANOS|Maximum number of stars <500>
+TMFSR|Frames between checks for Star death: <60> Frames
+REMAS|Chance of a star destruction, 1 in <5>
+```
+The config just shown is very easy to understand, the only thing that may be confusing is the part to the left, however, the user shouldn't be interacting with that part anyway.
