@@ -1,4 +1,4 @@
-# Basic Usage
+# Reading a value
 
 There are many ways to use Fancy Config, but here is a basic example:
 
