@@ -49,7 +49,7 @@ REMAS|Chance of a star destruction, 1 in <5>
 ```
 The config just shown is very easy to understand, the only thing that may be confusing is the part to the left, however, the user shouldn't be interacting with that part anyway.
 
-#Data Types
+# Data Types
 You can use four different forced data types with Fancy Config with the optional Type Indentifiers.
 
 With Type Indentifiers, an example file may look like this:
